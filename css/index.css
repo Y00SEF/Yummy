@@ -1,0 +1,198 @@
+/*Shared Styles */
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+li {
+  display: inline-block;
+  
+}
+:root {
+  --primary-color: #343434;
+  --btn-color: #343434;
+  --primary-color-opacity: #f4d3d9;
+  --gray-color: #dee3e4;
+  --section-color: #f8f9fa;
+  --padding-section: 80px;
+  --main-duration: 300ms;
+  --black-color: #161618;
+  --text-color: #999;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 50px;
+}
+body {
+  background-color: black;
+  color: white;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  border: none;
+  outline: none;
+}
+
+button:focus,
+a:focus {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: none;
+}
+
+span,
+a {
+  display: inline-block;
+}
+
+.container {
+  width: 88%;
+  padding-inline: 10px;
+  margin-inline: auto;
+}
+
+::-webkit-scrollbar {
+  background-color: var(--gray-color);
+  width: 12px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--primary-color);
+  border-radius: 5px;
+}
+.section {
+  padding-block: var(--padding-section);
+}
+
+/* Nav Bar Styles */
+.nav-tab{
+    background-color: #0D0D0D;
+    width: 240px;
+}
+.logo{
+    width: 50px;
+}
+
+i{
+    cursor: pointer;
+}
+
+.meal-layer{
+    width: 100%;
+    height: 100%;
+    background-color: #f9f6f6ca;
+    top: 100%;
+    transition: .5s;
+}
+
+.meal:hover .meal-layer{
+    top: 0;
+}
+
+.side-nav-menu{
+    z-index: 99;
+}
+
+.cursor-pointer{
+    cursor: pointer;
+}
+
+.alert{
+    width: fit-content;
+}
+
+.spinner{
+    z-index: 999;
+    display: flex;
+}
+
+.inner{
+    position: absolute;
+    z-index: 9;
+    background-color: #19191a;
+    display: flex;
+}
+
+
+.links{
+  color: #fff;
+}
+
+.footer{
+  color: #fff;
+}
+
+.icons{
+  color: #fff;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+/* Styles For Items Section */
+.row .food .slide {
+  visibility: hidden;
+  transition: 0.5s;
+  transform: translateY(100%);
+  -webkit-transform: translateY(100%);
+  -moz-transform: translateY(100%);
+  -ms-transform: translateY(100%);
+  -o-transform: translateY(100%);
+  -webkit-transition: 0.5s;
+  -moz-transition: 0.5s;
+  -ms-transition: 0.5s;
+  -o-transition: 0.5s;
+}
+
+.row .food:hover .slide {
+  visibility: visible;
+  transform: translateY(0%);
+  -webkit-transform: translateY(0%);
+  -moz-transform: translateY(0%);
+  -ms-transform: translateY(0%);
+  -o-transform: translateY(0%);
+}
+/* Steyls The Dialog */
+.dialog {
+  width: fit-content !important;
+  height: fit-content !important;
+}
+.red {
+  width: 20px;
+  height: 20px;
+  background-color: #dc143c;
+}
+
+.yellow {
+  width: 20px;
+  height: 20px;
+  background-color: #ff9d00;
+}
+
+.blue {
+  width: 20px;
+  height: 20px;
+  background-color: #08cb00;
+}
